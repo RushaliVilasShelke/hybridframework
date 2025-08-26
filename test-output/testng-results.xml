@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-14T16:12:21 IST" name="Suite" finished-at="2025-08-14T16:14:02 IST" duration-ms="100765">
+    <groups>
+    </groups>
+    <test started-at="2025-08-14T16:12:21 IST" name="Test" finished-at="2025-08-14T16:14:02 IST" duration-ms="100765">
+      <class name="Test.InvoiceTest">
+        <test-method is-config="true" signature="initialization()[pri:0, instance:Test.InvoiceTest@1573f9fc]" started-at="2025-08-14T16:12:21 IST" name="initialization" finished-at="2025-08-14T16:12:50 IST" duration-ms="28278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialization -->
+        <test-method signature="invoicecheck(pojo.DetailsTest)[pri:1, instance:Test.InvoiceTest@1573f9fc]" started-at="2025-08-14T16:12:50 IST" name="invoicecheck" data-provider="employeejson" finished-at="2025-08-14T16:14:01 IST" duration-ms="71770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[DetailsTest [ Number=1200,selectcargocommity=ELECTRICAL EQUIPMENTS,BL=Telex/Surrender Bill of Lading,PurchaseOrder=996521, ComapnyName=Altius Company ,PersoncName=Altius Mihan, PhoneNumber=9087653421, EmailAddress=demo@mailinator.com, fullName=Alt,Phone=9807653402, Address=Mihan zone-1, pincodes=440087,cityname=Nagpur, countrys=india,State=Maharashtra ,Gstno=AAAAP0267H2ZN , IECno=0100000011,panid=BAJPC4350M,contactfirstname=Altius ,contactLastName= Company ,contactmobilenumber=9876540321, contactemailid=demo1@mailinator.com ,contactreferedto=Compliance Advisory Services,contactmesg=Text]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invoicecheck -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.InvoiceTest@1573f9fc]" started-at="2025-08-14T16:14:03 IST" name="tearDown" finished-at="2025-08-14T16:14:04 IST" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.InvoiceTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

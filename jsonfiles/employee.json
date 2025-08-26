@@ -1,0 +1,32 @@
+[
+    {
+			"Number":"1200",
+ 		"selectcargocommity":"ELECTRICAL EQUIPMENTS",
+   			"BL":"Telex/Surrender Bill of Lading",
+		     "PurchaseOrder":"996521",
+			  "ComapnyName":"Altius Company",
+			   "PersoncName":"Altius Mihan",
+			   "PhoneNumber":"9087653421",
+			    "EmailAddress":"demo@mailinator.com",
+	          "fullName":"Alt",
+			  "Phone":"9807653402",
+			  "Address":"Mihan zone-1",
+			  "pincodes":"440087",
+			  "cityname":"Nagpur",
+			  "countrys":"india",
+			  "State":"Maharashtra",
+			  "Gstno":"AAAAP0267H2ZN",
+			  "IECno":"0100000011",
+			  "panid":"BAJPC4350M",
+		     "contactfirstname":"Altius",
+			  "contactLastName":"Company",
+			  "contactmobilenumber":"9876540321",
+			  "contactemailid":"demo1@mailinator.com",
+			  "contactreferedto":"Compliance Advisory Services",
+			  "contactmesg":"Text"
+			  
+     }
+   			
+
+]
+
